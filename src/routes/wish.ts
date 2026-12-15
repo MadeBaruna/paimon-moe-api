@@ -29,8 +29,8 @@ import {
   wishSummaryWinRateOff5,
 } from '../stores/wishSummary';
 
-const LATEST_CHARACTER_BANNER = 300109;
-const LATEST_WEAPON_BANNER = 400108;
+const LATEST_CHARACTER_BANNER = 300110;
+const LATEST_WEAPON_BANNER = 400109;
 
 export default async function (server: FastifyInstance): Promise<void> {
   server.get(

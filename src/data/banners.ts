@@ -1163,6 +1163,17 @@ export const banners: { [key: number]: Banner } = {
     featured: ['zibai', 'linnea'],
     featuredRare: ['illuga', 'aino', 'ningguang'],
   },
+  300110: {
+    name: 'Darkest Night Turns to Dawn',
+    image: 1,
+    shortName: 'Anastasya',
+    start: '2026-12-16 06:00:00',
+    end: '2027-01-05 17:59:59',
+    color: '#e0ffff',
+    featured: ['anastasya', 'danica'],
+    featuredRare: ['alyosha', 'layla', 'sucrose'],
+    timezoneDependent: true,
+  },
 
   400001: {
     name: 'Epitome Invocation',
@@ -2878,7 +2889,30 @@ export const banners: { [key: number]: Banner } = {
     end: '2026-12-15 14:59:59',
     color: '#eae5e1',
     featured: ['lightbearing_moonshard', 'golden_frostbound_oath'],
-    featuredRare: ['portable_power_saw', 'range_gauge', 'sacrificial_sword', 'favonius_lance', 'eye_of_perception'],
+    featuredRare: [
+      'portable_power_saw',
+      'range_gauge',
+      'sacrificial_sword',
+      'favonius_lance',
+      'eye_of_perception',
+    ],
+  },
+  400109: {
+    name: 'Epitome Invocation',
+    image: 109,
+    shortName: 'Silverdawn',
+    start: '2026-12-16 06:00:00',
+    end: '2027-01-05 17:59:59',
+    color: '#ffb169',
+    featured: ['silverdawn', 'torrents_of_spring'],
+    featuredRare: [
+      'breezeborne_refrain',
+      'lions_roar',
+      'rainslasher',
+      'favonius_lance',
+      'sacrificial_fragments',
+    ],
+    timezoneDependent: true,
   },
 
   500001: {
